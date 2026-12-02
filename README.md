@@ -62,4 +62,3 @@
 
 - **[Gestión de Pacientes](https://github.com/ThiagoGodoy777/GestiondePacientes):** Sistema de escritorio en C# y .NET (Windows Forms, Entity Framework Core, SQLite y pruebas unitarias con xUnit) diseñado para recepción médica, permitiendo gestionar turnos, seguimiento de resultados y estadísticas protegidas por PIN desde una interfaz unificada.
 - **[Proyecto Arduino (Juego del Ahorcado)](https://github.com/ThiagoGodoy777/ProyectoArduino):** Sistema embebido interactivo programado en C++ sobre Arduino Uno, integrando pantalla LCD, teclado matricial, LED RGB de estado y retroalimentación sonora.
-- **[Portfolio Web Personal](https://thiagogodoy777.github.io/portfolio/):** Sitio responsivo desarrollado desde cero con HTML5, CSS3 y JavaScript Vanilla, con reproductor de audio flotante de pistas propias, persistencia de tema claro/oscuro y carrusel infinito de tecnologías.
